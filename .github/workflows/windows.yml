@@ -3,10 +3,8 @@
 # Запуск вручную: gh workflow run windows.yml -R Slider007/qgis-temp-layers-to-folder
 name: Windows
 
+# Только вручную: раннера Windows на git.home нет, задача на push висела бы в очереди.
 on:
-  push:
-    branches: [main]
-    paths-ignore: ["**.md", "docs/**"]
   workflow_dispatch:
 
 jobs:

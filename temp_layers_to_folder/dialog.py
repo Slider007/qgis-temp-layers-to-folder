@@ -109,7 +109,7 @@ class SaveTempLayersDialog(QDialog):
         self.mode_package = QRadioButton("Собрать все слои в папку data_all")
         self.mode_package.setToolTip(
             "Слои, свои картинки и свободные шрифты копируются в папку data_all рядом с файлом "
-            "проекта, проект переключается на них и сохраняется — исходные файлы можно удалить. "
+            "проекта,\nпроект переключается на них и сохраняется — исходные файлы можно удалить.\n"
             "Онлайн-слои (WMS, XYZ) остаются онлайн-слоями.")
         self._radios = {MODE_TEMP: self.mode_temp, MODE_PACKAGE: self.mode_package}
         mode_col = QVBoxLayout()
@@ -133,8 +133,9 @@ class SaveTempLayersDialog(QDialog):
             self.format.addItem(f["label"], f["key"])
         self.format.setToolTip(
             "«Оставить родные форматы файлов» — файлы слоёв копируются как есть, со всеми "
-            "сопутствующими файлами (.shx, .dbf, .prj, .tfw, стили). GeoPackage и другие файлы с "
-            "несколькими слоями копируются один раз. Так собираются и облака точек с сетками. "
+            "сопутствующими файлами (.shx, .dbf, .prj, .tfw, стили).\n"
+            "GeoPackage и другие файлы с несколькими слоями копируются один раз. "
+            "Так собираются и облака точек с сетками.\n"
             "Слои без файла (в памяти, из баз) сохраняются в GeoPackage, как и слои со сменой "
             "системы координат.")
         form.addRow("Формат:", self.format)

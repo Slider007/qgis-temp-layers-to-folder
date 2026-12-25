@@ -17,7 +17,7 @@ sys.path.insert(0, os.path.dirname(HERE))
 from qgis.PyQt.QtCore import QCoreApplication, QSettings  # noqa: E402
 
 PROFILE = os.path.join(HERE, "_profile")
-OUT = os.path.join(HERE, "_out")
+OUT = os.path.join(HERE, "_out", "test")  # tests/_out/check — логи полной проверки, их тесты не трогают
 shutil.rmtree(PROFILE, ignore_errors=True)
 shutil.rmtree(OUT, ignore_errors=True)
 QSettings.setDefaultFormat(QSettings.Format.IniFormat)
